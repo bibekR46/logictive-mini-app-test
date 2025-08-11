@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Logictive – What We Do & How</title>
+  <meta name="description" content="Logictive Solutions: From raw data to AI-ready datasets. Explore our services and annotation workflow." />
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { brand: '#1D4BA7', brandLight: '#4D7DDE' }
+        }
+      }
+    }
+  </script>
+  <style>
+    .glass { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); }
+    .pill { padding:.35rem .7rem; border-radius:9999px; border:1px solid rgba(255,255,255,.15); background:rgba(255,255,255,.05); font-size:.8rem }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-slate-900 via-slate-950 to-black text-slate-100">
+  <main class="mx-auto max-w-6xl px-6 pb-16">
+    <header class="pt-10">
+      <div class="flex items-center gap-3">
+        <div class="h-11 w-11 rounded-2xl bg-gradient-to-br from-brand to-brandLight flex items-center justify-center shadow-lg shadow-blue-500/20">
+          <svg viewBox="0 0 24 24" class="h-6 w-6 text-white" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2v20M2 12h20"></path>
+          </svg>
+        </div>
+        <div>
+          <h1 class="text-2xl md:text-3xl font-semibold tracking-tight">Logictive Solutions</h1>
+          <p class="text-sm text-slate-300">From raw data → AI‑ready datasets</p>
+        </div>
+        <img src="logo.svg" alt="Logictive logo" class="ml-auto h-9 w-auto opacity-90" />
+      </div>
+
+      <div class="mt-6 flex flex-wrap gap-2">
+        <span class="pill">Images</span>
+        <span class="pill">Videos</span>
+        <span class="pill">Audio</span>
+        <span class="pill">Text</span>
+        <span class="pill">3D LiDAR</span>
+      </div>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- Card 1 -->
+        <div class="glass rounded-2xl p-5 hover:translate-y-[-2px] transition">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="h-8 w-8 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center">
+              <svg viewBox="0 0 24 24" class="h-5 w-5 text-blue-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"></path></svg>
+            </div>
+            <h3 class="text-lg font-medium">Data Annotation</h3>
+          </div>
+          <p class="text-sm text-slate-300 mb-3">We transform raw data—images, videos, audio, documents, and 3D LiDAR—into structured, labeled datasets ready for AI/ML.</p>
+          <ul class="space-y-1 text-sm text-slate-300">
+            <li class="flex gap-2 items-start"><svg viewBox="0 0 24 24" class="h-4 w-4 mt-0.5 text-blue-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"></path></svg>Bounding boxes, polygons, keypoints, segmentation</li>
+            <li class="flex gap-2 items-start"><svg viewBox="0 0 24 24" class="h-4 w-4 mt-0.5 text-blue-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"></path></svg>Video event tagging & tracking</li>
+            <li class="flex gap-2 items-start"><svg viewBox="0 0 24 24" class="h-4 w-4 mt-0.5 text-blue-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"></path></svg>Audio transcription & validation</li>
+            <li class="flex gap-2 items-start"><svg viewBox="0 0 24 24" class="h-4 w-4 mt-0.5 text-blue-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"></path></svg>NLP labeling for documents & forms</li>
+            <li class="flex gap-2 items-start"><svg viewBox="0 0 24 24" class="h-4 w-4 mt-0.5 text-blue-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"></path></svg>LiDAR point cloud labeling</li>
+          </ul>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="glass rounded-2xl p-5 hover:translate-y-[-2px] transition">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="h-8 w-8 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center">
+              <svg viewBox="0 0 24 24" class="h-5 w-5 text-green-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"></path></svg>
+            </div>
+            <h3 class="text-lg font-medium">Quality Assurance</h3>
+          </div>
+          <p class="text-sm text-slate-300 mb-3">Two-tier QA with best-performer or QA Lead review, inter-annotator agreement checks, and sampling.</p>
+          <ul class="space-y-1 text-sm text-slate-300">
+            <li class="flex gap-2 items-start"><svg viewBox="0 0 24 24" class="h-4 w-4 mt-0.5 text-green-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"></path></svg>Guideline‑driven reviews & escalation</li>
+            <li class="flex gap-2 items-start"><svg viewBox="0 0 24 24" class="h-4 w-4 mt-0.5 text-green-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"></path></svg>Precision/recall tracking</li>
+            <li class="flex gap-2 items-start"><svg viewBox="0 0 24 24" class="h-4 w-4 mt-0.5 text-green-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"></path></svg>Audit trail of changes</li>
+          </ul>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="glass rounded-2xl p-5 hover:translate-y-[-2px] transition">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="h-8 w-8 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center">
+              <svg viewBox="0 0 24 24" class="h-5 w-5 text-cyan-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h10M4 17h7"></path></svg>
+            </div>
+            <h3 class="text-lg font-medium">Delivery & Support</h3>
+          </div>
+          <p class="text-sm text-slate-300 mb-3">We export annotations in your formats (COCO, Pascal VOC, YOLO, JSON/CSV) and integrate with MLOps pipelines.</p>
+          <ul class="space-y-1 text-sm text-slate-300">
+            <li class="flex gap-2 items-start"><svg viewBox="0 0 24 24" class="h-4 w-4 mt-0.5 text-cyan-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"></path></svg>Secure SFTP/S3/Drive handoff</li>
+            <li class="flex gap-2 items-start"><svg viewBox="0 0 24 24" class="h-4 w-4 mt-0.5 text-cyan-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"></path></svg>Schema/version control</li>
+            <li class="flex gap-2 items-start"><svg viewBox="0 0 24 24" class="h-4 w-4 mt-0.5 text-cyan-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"></path></svg>Throughput & SLA reporting</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- How We Work -->
+    <section class="mt-12">
+      <div class="flex items-center gap-3 mb-4">
+        <div class="h-8 w-8 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center">
+          <svg viewBox="0 0 24 24" class="h-5 w-5 text-indigo-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M12 3v18"></path></svg>
+        </div>
+        <h2 class="text-xl md:text-2xl font-semibold">How We Work</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="glass rounded-2xl p-5"><h3 class="font-medium">1. Secure Data Intake</h3><p class="text-sm text-slate-300 mt-1">Share via SFTP/S3/Drive. Access is role-based; NDAs & least-privilege.</p></div>
+        <div class="glass rounded-2xl p-5"><h3 class="font-medium">2. Scoping & Guidelines</h3><p class="text-sm text-slate-300 mt-1">Define taxonomy, edge cases, sampling, QA metrics, and SLAs.</p></div>
+        <div class="glass rounded-2xl p-5"><h3 class="font-medium">3. Task Assignment</h3><p class="text-sm text-slate-300 mt-1">Team Captains allocate tasks by expertise and schedule sprints.</p></div>
+        <div class="glass rounded-2xl p-5"><h3 class="font-medium">4. Annotation</h3><p class="text-sm text-slate-300 mt-1">We label in CVAT, Labelbox, Dataloop, V7 Darwin, or your in-house tools.</p></div>
+        <div class="glass rounded-2xl p-5"><h3 class="font-medium">5. Quality Assurance</h3><p class="text-sm text-slate-300 mt-1">Tiered review, IAA checks, corrective feedback loops, sampling.</p></div>
+        <div class="glass rounded-2xl p-5"><h3 class="font-medium">6. Delivery & Reporting</h3><p class="text-sm text-slate-300 mt-1">COCO/YOLO/VOC/JSON/CSV exports with audit logs and SLA reports.</p></div>
+      </div>
+    </section>
+
+    <!-- Industries -->
+    <section class="mt-12">
+      <div class="flex items-center gap-3 mb-4">
+        <div class="h-8 w-8 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center">
+          <svg viewBox="0 0 24 24" class="h-5 w-5 text-emerald-300" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"></circle></svg>
+        </div>
+        <h2 class="text-xl md:text-2xl font-semibold">Industries We Serve</h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+        <div class="glass rounded-2xl p-5"><h3 class="font-medium">Autonomous Vehicles</h3><p class="text-sm text-slate-300 mt-1">Object detection, segmentation, LiDAR point clouds</p></div>
+        <div class="glass rounded-2xl p-5"><h3 class="font-medium">Agriculture</h3><p class="text-sm text-slate-300 mt-1">Crop/weed identification, yield estimation datasets</p></div>
+        <div class="glass rounded-2xl p-5"><h3 class="font-medium">Healthcare</h3><p class="text-sm text-slate-300 mt-1">Medical image labeling, DICOM/NIfTI handling</p></div>
+        <div class="glass rounded-2xl p-5"><h3 class="font-medium">Retail & E‑commerce</h3><p class="text-sm text-slate-300 mt-1">Product tagging, attributes, search enrichment</p></div>
+        <div class="glass rounded-2xl p-5"><h3 class="font-medium">Insurance & Finance</h3><p class="text-sm text-slate-300 mt-1">Document tagging, form digitization, KYC support</p></div>
+        <div class="glass rounded-2xl p-5"><h3 class="font-medium">Sports Analytics</h3><p class="text-sm text-slate-300 mt-1">Player tracking, event tagging in video</p></div>
+        <div class="glass rounded-2xl p-5"><h3 class="font-medium">Geospatial</h3><p class="text-sm text-slate-300 mt-1">Satellite & drone imagery annotation</p></div>
+      </div>
+    </section>
+
+    <!-- Tools & Formats -->
+    <section class="mt-12">
+      <div class="flex items-center gap-3 mb-4">
+        <div class="h-8 w-8 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center">
+          <svg viewBox="0 0 24 24" class="h-5 w-5 text-cyan-300" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h10M4 17h7"></path></svg>
+        </div>
+        <h2 class="text-xl md:text-2xl font-semibold">Tools & Formats</h2>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <span class="pill">CVAT</span>
+        <span class="pill">Labelbox</span>
+        <span class="pill">Dataloop</span>
+        <span class="pill">V7 Darwin</span>
+        <span class="pill">Segments.ai</span>
+        <div class="w-full"></div>
+        <span class="pill">COCO</span>
+        <span class="pill">YOLO</span>
+        <span class="pill">Pascal VOC</span>
+        <span class="pill">JSON</span>
+        <span class="pill">CSV</span>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 mt-12">
+      <div class="mx-auto max-w-6xl px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-3 text-sm text-slate-300">
+        <a href="https://www.logictive.solutions" target="_blank" class="hover:underline">www.logictive.solutions</a>
+        <p>© <span id="yr"></span> Logictive Solutions — Your partner in building smarter AI.</p>
+      </div>
+    </footer>
+  </main>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
